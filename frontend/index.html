@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebScraper Pro | Inteligencia en Extracción</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+    <!-- Note: Standard icons will be handled with emojis for simplicity or I can use FontAwesome -->
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <header>
+                <h1>Scraper Pro</h1>
+                <p>Captura HTML y PDF con precisión quirúrgica</p>
+            </header>
+
+            <div class="content">
+                <div class="input-group">
+                    <label for="url-input">URL del sitio web</label>
+                    <input type="text" id="url-input" placeholder="https://ejemplo.com">
+                </div>
+
+                <div class="options-grid">
+                    <div class="input-group">
+                        <label for="depth-input">Nivel de Anidamiento (0 = solo esta página)</label>
+                        <input type="number" id="depth-input" min="0" max="3" value="0">
+                    </div>
+                    <div class="input-group" style="display: flex; align-items: flex-end; padding-bottom: 0.5rem;">
+                        <label class="checkbox-group">
+                            <input type="checkbox" id="pdf-toggle" checked>
+                            <span>Convertir a PDF</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button id="start-btn" class="btn-primary">
+                    <div class="loader" id="loader"></div>
+                    <span id="btn-text">Iniciar Scraping</span>
+                </button>
+
+                <div id="error-msg" class="status-error"></div>
+
+                <div id="results-section" class="results-section">
+                    <h2 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Resultados Obtenidos</h2>
+                    <div id="results-list" class="results-list">
+                        <!-- Items will be injected here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
